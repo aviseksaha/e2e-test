@@ -1,0 +1,19 @@
+{
+    "name": "mambo-e2e-tests",
+    "version": "1.0.0",
+    "description": "Cypress E2E Test Suite",
+    "license": "UNLICENSED",
+    "dependencies": {
+        "@badeball/cypress-cucumber-preprocessor": "^24.0.0",
+        "@bahmutov/cypress-esbuild-preprocessor": "^2.2.8",
+        "cypress": "^15.8.0",
+        "cypress-mochawesome-reporter": "^4.0.2",
+        "cypress-on-fix": "^1.1.0",
+        "esbuild": "^0.27.1",
+        "wait-on": "^9.0.3"
+    },
+    "devDependencies": {
+        "ts-node": "^10.9.2",
+        "typescript": "^5.9.3"
+    }
+}
